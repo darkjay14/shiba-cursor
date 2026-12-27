@@ -194,7 +194,7 @@
      turning its whole body toward the direction of travel; when it arrives
      it sits upright facing you with the dot resting at its paw. */
   @media (hover:hover) and (pointer:fine){
-    body,body *{cursor:none !important}
+    body,body *{cursor:auto}
   }
   #cursorDot{position:fixed;left:0;top:0;z-index:220;width:9px;height:9px;border-radius:50%;
     background:var(--ink);pointer-events:none;opacity:0;will-change:transform;
@@ -458,7 +458,7 @@
   .desktop-bar span{margin-left:8px;color:var(--ink-2)}
   .play-area{position:relative;flex:1;min-height:360px;background:
       radial-gradient(circle,#D8D2C4 1.6px,transparent 1.7px) 0 0/26px 26px,#F7F3E8;
-      touch-action:none;cursor:none;overflow:hidden}
+      touch-action:none;cursor:auto;overflow:hidden}
   .play-area .fake-icon{position:absolute;width:74px;text-align:center;font-size:.72rem;font-weight:700;color:var(--ink-2)}
   .play-area .fake-icon .ic{width:46px;height:46px;margin:0 auto 5px;border-radius:13px;display:grid;place-items:center;color:#fff}
   .play-area .fake-icon svg{width:24px;height:24px}
